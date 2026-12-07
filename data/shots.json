@@ -2569,6 +2569,56 @@
           "attempts": 2
         }
       }
+    },
+    {
+      "id": "mxcremu5j1gi",
+      "date": "2026-12-06",
+      "zones": {
+        "rpm": {
+          "makes": 5,
+          "attempts": 7
+        },
+        "rwm": {
+          "makes": 10,
+          "attempts": 14
+        },
+        "ft": {
+          "makes": 6,
+          "attempts": 11
+        },
+        "rc3": {
+          "makes": 0,
+          "attempts": 2
+        },
+        "rw3": {
+          "makes": 1,
+          "attempts": 2
+        },
+        "ct3": {
+          "makes": 0,
+          "attempts": 1
+        },
+        "lw3": {
+          "makes": 0,
+          "attempts": 1
+        },
+        "lc3": {
+          "makes": 0,
+          "attempts": 1
+        },
+        "lwm": {
+          "makes": 6,
+          "attempts": 13
+        },
+        "lpm": {
+          "makes": 6,
+          "attempts": 10
+        },
+        "paint_ur": {
+          "makes": 3,
+          "attempts": 5
+        }
+      }
     }
   ]
 }
