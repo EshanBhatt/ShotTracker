@@ -2619,6 +2619,56 @@
           "attempts": 5
         }
       }
+    },
+    {
+      "id": "mxfeiajmh8rb",
+      "date": "2026-12-08",
+      "zones": {
+        "rpm": {
+          "makes": 5,
+          "attempts": 8
+        },
+        "rwm": {
+          "makes": 5,
+          "attempts": 16
+        },
+        "ft": {
+          "makes": 4,
+          "attempts": 10
+        },
+        "lwm": {
+          "makes": 4,
+          "attempts": 8
+        },
+        "lpm": {
+          "makes": 6,
+          "attempts": 10
+        },
+        "paint_ur": {
+          "makes": 1,
+          "attempts": 1
+        },
+        "paint_ul": {
+          "makes": 2,
+          "attempts": 3
+        },
+        "lc3": {
+          "makes": 0,
+          "attempts": 1
+        },
+        "lw3": {
+          "makes": 2,
+          "attempts": 2
+        },
+        "ct3": {
+          "makes": 0,
+          "attempts": 1
+        },
+        "rc3": {
+          "makes": 1,
+          "attempts": 2
+        }
+      }
     }
   ]
 }
