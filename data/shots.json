@@ -2719,6 +2719,32 @@
           "attempts": 7
         }
       }
+    },
+    {
+      "id": "mxtt7m1of142",
+      "date": "2026-12-18",
+      "zones": {
+        "rc3": {
+          "makes": 1,
+          "attempts": 3
+        },
+        "rw3": {
+          "makes": 1,
+          "attempts": 3
+        },
+        "ct3": {
+          "makes": 1,
+          "attempts": 4
+        },
+        "lw3": {
+          "makes": 0,
+          "attempts": 3
+        },
+        "lc3": {
+          "makes": 3,
+          "attempts": 5
+        }
+      }
     }
   ]
 }
