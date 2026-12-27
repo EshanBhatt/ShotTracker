@@ -2745,6 +2745,56 @@
           "attempts": 5
         }
       }
+    },
+    {
+      "id": "my59fmq18rm4",
+      "date": "2026-12-26",
+      "zones": {
+        "rpm": {
+          "makes": 5,
+          "attempts": 8
+        },
+        "rwm": {
+          "makes": 6,
+          "attempts": 10
+        },
+        "ft": {
+          "makes": 4,
+          "attempts": 10
+        },
+        "lwm": {
+          "makes": 8,
+          "attempts": 12
+        },
+        "paint_ul": {
+          "makes": 1,
+          "attempts": 1
+        },
+        "lc3": {
+          "makes": 1,
+          "attempts": 3
+        },
+        "rw3": {
+          "makes": 0,
+          "attempts": 1
+        },
+        "lw3": {
+          "makes": 0,
+          "attempts": 3
+        },
+        "rc3": {
+          "makes": 1,
+          "attempts": 1
+        },
+        "lpm": {
+          "makes": 11,
+          "attempts": 20
+        },
+        "paint_ur": {
+          "makes": 1,
+          "attempts": 1
+        }
+      }
     }
   ]
 }
