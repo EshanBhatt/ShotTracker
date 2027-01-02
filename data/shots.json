@@ -2853,6 +2853,36 @@
           "attempts": 1
         }
       }
+    },
+    {
+      "id": "myds48wqz67g",
+      "date": "2027-01-01",
+      "zones": {
+        "rpm": {
+          "makes": 9,
+          "attempts": 9
+        },
+        "rwm": {
+          "makes": 11,
+          "attempts": 13
+        },
+        "lpm": {
+          "makes": 7,
+          "attempts": 9
+        },
+        "lwm": {
+          "makes": 6,
+          "attempts": 18
+        },
+        "ft": {
+          "makes": 7,
+          "attempts": 9
+        },
+        "paint_lr": {
+          "makes": 1,
+          "attempts": 1
+        }
+      }
     }
   ]
 }
